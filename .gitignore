@@ -1,0 +1,30 @@
+# Qt 编译产物
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+
+# Qt Creator 用户配置（含本机路径，不应提交）
+*.pro.user
+*.pro.user.*
+
+# 构建目录
+build-*/
+debug/
+release/
+Makefile
+Makefile.Debug
+Makefile.Release
+object_script.*
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.qmake.stash
+
+# 系统文件
+.DS_Store
+Thumbs.db
